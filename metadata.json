@@ -1,0 +1,6 @@
+{
+  "name": "เมืองร่มรื่น ไร้ท่วม (RainSafe Town 3D)",
+  "description": "เกม 3 มิติแนววิศวกรรมชุมชนและการจัดการเมือง แก้ไขปัญหาน้ำท่วมขังถนนเมื่อฝนตกหนัก จัดทำโดย นางสาวอารยา เจริญศิลป์ ม.4/12 เลขที่ 1",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
